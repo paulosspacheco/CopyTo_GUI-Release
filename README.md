@@ -4,7 +4,7 @@
 
 ## Baixar
 
-Todos os links de download estão em **[DOWNLOADS.md](DOWNLOADS.md)**: Windows (64 bits), Linux (64 bits) e o script do celular Android.
+Baixe em **[DOWNLOADS.md](DOWNLOADS.md)** (Windows, Linux e celular Android) e veja o que mudou em cada versão em **[NOVIDADES.md](docs/NOVIDADES.md)**.
 
 ## Por onde começar
 
@@ -19,7 +19,7 @@ Todos os links de download estão em **[DOWNLOADS.md](DOWNLOADS.md)**: Windows (
 ## Instalação em resumo
 
 - **Windows:** baixe o instalador `.exe` e dê dois cliques.
-- **Linux:** baixe o instalador, dê permissão de execução (`chmod +x CopyToInstaller-<versão>`) e rode `./CopyToInstaller-<versão>`.
+- **Linux:** baixe o instalador, dê permissão de execução (`chmod +x CopyToInstaller-<versão>`) e rode `./CopyToInstaller-<versão>`. Requer Linux 64 bits (x86_64) com glibc 2.31 ou mais nova: Ubuntu 20.04+, Mint 20+, Debian 11+, Fedora, openSUSE, Manjaro. Não roda no Alpine.
 
 Os detalhes, com as telas do instalador, estão no [Manual do Usuário](docs/ManualUsuario_CopyToGUI.md#31-instalar-o-copyto).
 
