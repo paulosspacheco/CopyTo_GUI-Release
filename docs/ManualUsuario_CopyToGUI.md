@@ -1,6 +1,6 @@
 # CopyTo — Manual do Usuário
 
-**Versão do programa descrita aqui:** 1.8.0 (21/11/2026)
+**Versão do programa descrita aqui:** 1.9.0 (30/11/2026)
 
 ---
 
@@ -20,7 +20,7 @@ Três ideias para guardar:
 
 ## 2. O que você precisa
 
-- Um computador com o CopyTo GUI instalado.
+- Um computador com o CopyTo GUI instalado: Windows 64 bits, ou Linux 64 bits com glibc 2.31 ou mais nova (Ubuntu 20.04+, Mint 20+, Debian 11+, Fedora, openSUSE, Manjaro).
 - Conexão com a internet (menos quando o destino for um disco do próprio computador).
 - Uma conta no serviço onde vai guardar as cópias (por exemplo, uma conta Google para o Google Drive).
 
@@ -257,6 +257,7 @@ A instalação cria atalhos do CopyTo GUI no seu sistema. Eles são removidos na
 | A tela mostra **"(aguardando resposta do script)"**, mas o log já diz **"Operação finalizada"** | A cópia terminou. Pode seguir usando o programa normalmente. |
 | Navegador não abriu ao adicionar o Google Drive | Confirme que há um navegador padrão e tente adicionar de novo. |
 | Celular: **Não foi possível conectar** | Abra o Termux, confira o IP e confirme que os dois aparelhos estão no mesmo Wi-Fi. |
+| Linux: o instalador não abre e, no terminal, aparece `version 'GLIBC_2.34' not found` | Seu instalador é anterior à versão 1.9.0. Baixe a versão mais nova em [DOWNLOADS.md](../DOWNLOADS.md). Ela funciona em Ubuntu 20.04, Mint 20 e mais novos. |
 | Celular: parou no meio da cópia | O Android pode ter encerrado o Termux. Abra-o de novo, mantenha a tela ligada e sincronize outra vez. |
 
 ---

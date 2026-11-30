@@ -4,6 +4,16 @@ O que mudou em cada versão, explicado para quem usa o programa. A versão mais 
 
 ---
 
+## Versão 1.9.0 (30/11/2026)
+
+### Correções
+- Linux: o instalador e o programa agora funcionam em distribuições mais antigas (Ubuntu 20.04, Mint 20, Debian 11 e mais novas). Antes, nessas máquinas, o instalador não abria e o terminal mostrava `version 'GLIBC_2.34' not found`.
+
+### Requisitos
+- Linux 64 bits (x86_64) com glibc 2.31 ou mais nova. Não funciona no Alpine Linux.
+
+---
+
 ## Versão 1.8.1 (27/11/2026)
 
 ### Correções
