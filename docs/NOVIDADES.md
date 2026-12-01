@@ -4,6 +4,16 @@ O que mudou em cada versão, explicado para quem usa o programa. A versão mais 
 
 ---
 
+## Versão 1.9.1 (01/12/2026)
+
+### Correções
+- Windows: adicionar um provider não é mais interrompido no meio enquanto você responde às perguntas. Antes, a configuração era cancelada depois de 30 segundos, mesmo com você ainda digitando.
+- Windows: as perguntas da configuração dos providers "local" e "idrive_e2" agora aparecem na janela do programa.
+- Windows: no provider "local", a pasta de destino agora é escolhida numa janela de seleção de pastas.
+- Windows: letras acentuadas como "ç" e "Á" aparecem corretamente, em vez de um quadradinho "□".
+
+---
+
 ## Versão 1.9.0 (30/11/2026)
 
 ### Correções
