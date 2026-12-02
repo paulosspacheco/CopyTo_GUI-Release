@@ -1,8 +1,8 @@
 CopyTo Build Manifest
 =====================
-Versão:     1.9.1
-Data:       20261201
+Versão:     1.9.2
+Data:       20261202
 Plataforma: linux-x86_64
 
-Pacote:     CopyTo-1.9.1-linux-x86_64-20261201.zip
-Instalador: CopyToInstaller-1.9.1
+Pacote:     CopyTo-1.9.2-linux-x86_64-20261202.zip
+Instalador: CopyToInstaller-1.9.2

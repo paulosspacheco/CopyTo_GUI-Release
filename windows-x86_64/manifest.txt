@@ -1,8 +1,8 @@
 CopyTo Build Manifest
 =====================
-Versão:     1.9.1
-Data:       20261201
+Versão:     1.9.2
+Data:       20261202
 Plataforma: windows-x86_64
 
-Pacote:     CopyTo-1.9.1-windows-x86_64-20261201.zip
-Instalador: CopyToInstaller-1.9.1.exe
+Pacote:     CopyTo-1.9.2-windows-x86_64-20261202.zip
+Instalador: CopyToInstaller-1.9.2.exe
