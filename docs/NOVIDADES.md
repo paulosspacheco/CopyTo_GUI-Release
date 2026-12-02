@@ -4,6 +4,21 @@ O que mudou em cada versão, explicado para quem usa o programa. A versão mais 
 
 ---
 
+## Versão 1.9.2 (02/12/2026)
+
+### Novidades
+- Novo [guia dos providers](GUIA_PROVIDERS.md), que ajuda a escolher onde guardar suas cópias: quanto custa cada serviço, se é rápido e para quem serve. Inclui o Mega.
+
+### Correções
+- Linux: ao adicionar o provider Mega, a ação falhava quando o rclone do sistema não tinha suporte ao Mega, e o provider ficava pela metade, sem poder ser removido. Agora o CopyTo baixa automaticamente a versão oficial do rclone, que passa a ser usada por todos os providers, e desfaz a configuração se a adição falhar.
+- Linux: ao excluir um provider, o CopyTo apagava do arquivo `~/.bashrc` os aliases de todos os providers, não só os do provider excluído. Agora só o atalho daquele provider é removido, e os aliases gerais só saem quando não resta nenhum provider.
+
+### Atenção
+- Se os seus aliases sumiram por causa desse problema, recrie-os com `CopyTo_Installer.sh --repair-aliases` e depois rode `source ~/.bashrc`. O status do instalador agora mostra **"⚠️ Incompletos"** quando só parte dos aliases ficou no `~/.bashrc`.
+- Contas Mega com verificação em duas etapas (2FA) ainda não são suportadas.
+
+---
+
 ## Versão 1.9.1 (01/12/2026)
 
 ### Correções
