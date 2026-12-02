@@ -4,12 +4,14 @@
 
 ### ➕ Funcionalidades
 
+- 2026-12-02 14:22 adiciona : lançado versão 1.9.2
 - 2026-11-30 15:30 adiciona : Linux: o instalador e o programa agora funcionam em distribuições mais antigas (Ubuntu 20.04, Mint 20, Debian 11 e mais novas). Antes, nessas máquinas, o instalador não abria e o terminal mostrava `version 'GLIBC_2.34' not found`
 - 2026-11-18 16:40 adiciona : Criado arquivo README.md
 - 2026-11-18 16:01 inicialização do projeto release
 
 ### 🐛 Correções
 
+- 2026-12-02 14:25 corrige : Ajustes no provider mega.
 - 2026-12-02 11:53 corrige : Lançado versão 1.9.2 que atualiza a adição e remoção do provider mega
 - 2026-11-21 11:46 corrige : Corrigido para desnecessária ao instalar a versão windows . Parava com a msg "Status Final"
 
@@ -29,4 +31,4 @@
 - 2026-11-18 17:11 adiciona : Adicionado link para download dos executáveis
 
 ---
-_Gerado automaticamente em 2026-12-02 14:15:47_
+_Gerado automaticamente em 2026-12-02 14:26:16_
