@@ -11,6 +11,7 @@
 
 ### 🐛 Correções
 
+- 2026-12-02 14:44 corrige : O form licença do installer agora mostra a versão a ser instalada.
 - 2026-12-02 14:25 corrige : Ajustes no provider mega.
 - 2026-12-02 11:53 corrige : Lançado versão 1.9.2 que atualiza a adição e remoção do provider mega
 - 2026-11-21 11:46 corrige : Corrigido para desnecessária ao instalar a versão windows . Parava com a msg "Status Final"
@@ -31,4 +32,4 @@
 - 2026-11-18 17:11 adiciona : Adicionado link para download dos executáveis
 
 ---
-_Gerado automaticamente em 2026-12-02 14:26:16_
+_Gerado automaticamente em 2026-12-02 14:45:05_
