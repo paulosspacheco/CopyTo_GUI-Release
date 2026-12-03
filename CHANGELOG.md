@@ -32,4 +32,4 @@
 - 2026-11-18 17:11 adiciona : Adicionado link para download dos executáveis
 
 ---
-_Gerado automaticamente em 2026-12-02 14:45:05_
+_Gerado automaticamente em 2026-12-03 11:45:00_
