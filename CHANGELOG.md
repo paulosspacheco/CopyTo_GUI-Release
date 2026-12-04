@@ -18,6 +18,7 @@
 
 ### 📚 Documentação
 
+- 2026-12-03 11:45 atualiza : Atualizado o arquivo changelog.md
 - 2026-12-01 22:00 adiciona : Criado documento: GUIA_PROVIDERS.md
 - 2026-12-01 17:10 atualiza : Atualizado para versão 1.9.1
 - 2026-11-30 16:18 atualiza : Ajuste dos documentos para refletir mudanças na versão 1.9
@@ -32,4 +33,4 @@
 - 2026-11-18 17:11 adiciona : Adicionado link para download dos executáveis
 
 ---
-_Gerado automaticamente em 2026-12-03 11:45:00_
+_Gerado automaticamente em 2026-12-03 21:22:52_
